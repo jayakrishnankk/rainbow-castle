@@ -72,7 +72,7 @@ There is no turn timer in the school yard (you only pass through it); the turn c
 
 ### Kindergarten class (inside the school)
 
-**The class:** each child sees their own classmates. Avni's classmates, Millie, Rhett, Flora, KC, Stephanie, Hailey, Vera, Yana and Trenton, sit on the pink rug and wave hello (Ansh's classmates are coming soon; until then his lessons run without a helper). Tap a classmate to say hi; Carsi tells you what they love (strawberries, apples, ladybugs, stars or chicks), and that classmate helps in the next lesson (a little ⭐ shows who). If nobody is picked, a different classmate helps each time. The helper brings the things in an adding lesson and waves things away in a taking-away lesson, and the whole class nods along as the things are counted and waves at the end.
+**The class:** each child sees their own classmates. Avni's classmates (Millie, Rhett, Flora, KC, Stephanie, Hailey, Vera, Yana and Trenton) and Ansh's classmates (Ansh, TJ, Lennon, Shawn, Sebastian, Ollie and Everlot) sit on the pink rug and wave hello. Tap a classmate to say hi; Carsi tells you what they love (strawberries, apples, ladybugs, stars or chicks), and that classmate helps in the next lesson (a little ⭐ shows who). If nobody is picked, a different classmate helps each time. The helper brings the things in an adding lesson and waves things away in a taking-away lesson, and the whole class nods along as the things are counted and waves at the end.
 
 **What children do:** Princess Carsi is the teacher. The child picks **Add** (➕) or **Take away** (➖), and each lesson is a tiny story told with things on a counting mat:
 

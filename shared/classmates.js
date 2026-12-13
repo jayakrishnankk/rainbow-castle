@@ -15,8 +15,16 @@ const AVNI_CLASS = [
   { name: 'Yana',      skin: '#F9D5BA', hair: '#4A3020', style: 'long',     shirt: '#7FD0FF', fav: '🐥' },
   { name: 'Trenton',   skin: '#FADCC4', hair: '#A0703C', style: 'short',    shirt: '#C9F0C0', fav: '🐞' }
 ];
-// Ansh's classmates: still to come (the rug and the windows stay empty for him until then)
-const ANSH_CLASS = [];
+// Ansh's classmates
+const ANSH_CLASS = [
+  { name: 'Ansh',      skin: '#F3D2B8', hair: '#3B2A20', style: 'short', shirt: '#4D96FF', fav: '⭐' },
+  { name: 'TJ',        skin: '#F7CBA8', hair: '#6B4226', style: 'short', shirt: '#6BCB77', fav: '🍎' },
+  { name: 'Lennon',    skin: '#FADCC4', hair: '#E8B04B', style: 'curly', shirt: '#FF9F1C', fav: '🐞' },
+  { name: 'Shawn',     skin: '#F9D5BA', hair: '#A0703C', style: 'short', shirt: '#9B5DE5', fav: '🐥' },
+  { name: 'Sebastian', skin: '#F3D2B8', hair: '#4A3020', style: 'curly', shirt: '#FF5A5F', fav: '🍓' },
+  { name: 'Ollie',     skin: '#FADCC4', hair: '#B5532E', style: 'short', shirt: '#FFD84D', fav: '🍎' },
+  { name: 'Everlot',   skin: '#F7CBA8', hair: '#7A4A2A', style: 'curly', shirt: '#7FD0FF', fav: '⭐' }
+];
 
 export const CLASSES = [AVNI_CLASS, ANSH_CLASS];
 export const classOf = kidIdx => CLASSES[kidIdx] || [];
